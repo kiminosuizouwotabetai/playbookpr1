@@ -1,0 +1,16 @@
+BECOME password: 
+
+PLAY [Configure the web server] ************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [ubuntu]
+
+TASK [Install Nginx] ***********************************************************
+changed: [ubuntu]
+
+TASK [Ensure Nginx is running and enabled at boot] *****************************
+ok: [ubuntu]
+
+PLAY RECAP *********************************************************************
+ubuntu                     : ok=3    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

@@ -1,0 +1,13 @@
+BECOME password: 
+
+PLAY [Install Git] *************************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [ubuntu]
+
+TASK [Install Git] *************************************************************
+changed: [ubuntu]
+
+PLAY RECAP *********************************************************************
+ubuntu                     : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

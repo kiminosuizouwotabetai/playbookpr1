@@ -1,0 +1,7 @@
+*.retry
+*.log
+!evidence/*.log
+.ansible/
+.venv/
+vault.yml
+.vault_pass

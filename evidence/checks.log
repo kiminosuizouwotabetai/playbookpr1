@@ -1,0 +1,11 @@
+$ nginx -v
+nginx version: nginx/1.24.0 (Ubuntu)
+
+$ systemctl is-active nginx
+active
+
+$ systemctl is-enabled nginx
+enabled
+
+$ git --version
+bash: line 1: git: command not found

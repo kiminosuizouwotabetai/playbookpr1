@@ -1,0 +1,9 @@
+---
+- name: Remove Git
+  hosts: web
+  become: true
+  tasks:
+    - name: Remove Git
+      ansible.builtin.apt:
+        name: git
+        state: absent
